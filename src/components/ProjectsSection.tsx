@@ -7,14 +7,6 @@ import type { Project } from './ProjectCard';
 const projects: Project[] = [
   {
     number: '01',
-    name: 'human.tech',
-    href: 'https://human.tech/',
-    col1Image1: '/assets/ht-banner.jpg',
-    col1Image2: '/assets/ht-passport.webp',
-    col2Image: '/assets/ht-waap.jpg',
-  },
-  {
-    number: '02',
     name: 'HertzFlow',
     href: 'https://www.hertzflow.xyz/',
     col1Image1: '/assets/hf-banner.jpg',
@@ -22,12 +14,20 @@ const projects: Project[] = [
     col2Image: '/assets/hf-logo.jpg',
   },
   {
-    number: '03',
+    number: '02',
     name: 'Surf',
     href: 'https://asksurf.ai/?r=Perseus',
     col1Image1: '/assets/surf-home.png',
     col1Image2: '/assets/surf-signal-map.png',
     col2Image: '/assets/surf-skill-banner.jfif',
+  },
+  {
+    number: '03',
+    name: 'human.tech',
+    href: 'https://human.tech/',
+    col1Image1: '/assets/ht-banner.jpg',
+    col1Image2: '/assets/ht-passport.webp',
+    col2Image: '/assets/ht-waap.jpg',
   },
   {
     number: '04',
