@@ -12,6 +12,51 @@ interface Build {
 const builds: Build[] = [
   {
     number: '01',
+    name: 'Research Lab',
+    href: 'https://perseuslabs.grok.me/',
+    display: 'perseuslabs.grok.me',
+    description:
+      'Publishes on-chain research products. Live: Alpha Skill Calls and Labs Research Skill. Open for requests: Airdrop Alpha Terminal and Rule Witness.',
+    details: [
+      'Alpha Skill Calls: a public read of a Binance Alpha token, published as a thread',
+      'Labs Research Skill: menu-driven Binance Alpha forensic from a 0x contract address',
+      'Airdrop Alpha Terminal: a detailed brief on a named project, delivered on the site and by email',
+      'Rule Witness: a dated receipt of a campaign’s rules and contracts, with a later diff if they change',
+      'Look up a Request ID on the site to watch delivery and open the finished file',
+    ],
+  },
+  {
+    number: '02',
+    name: 'PQ Wallet',
+    href: 'https://qms-pq-wallet.vercel.app',
+    display: 'qms-pq-wallet.vercel.app',
+    description:
+      'Post-quantum LMS ERC-4337 smart account and browser extension wallet for QMS Testnet 2, with on-chain LMS verification and no ECDSA owner keys.',
+    details: [
+      'ERC-4337 smart accounts deployed through the PQAccountV2.2 factory and EntryPoint v0.7',
+      'Chrome and Edge extension with EIP-6963, an injected EIP-1193 provider and WalletConnect v2',
+      'LMS hash-based signatures (RFC 8554) verified on-chain instead of ECDSA',
+      'Local vault encrypted with Argon2id and AES-256-GCM, plus a 12-word recovery phrase',
+      'Source: github.com/Arafat128/qms-pq-account',
+    ],
+  },
+  {
+    number: '03',
+    name: 'QMS Recurring Agent',
+    href: 'https://qms-recurring-agent.vercel.app',
+    display: 'qms-recurring-agent.vercel.app',
+    description:
+      'Non-custodial recurring DCA swaps and scheduled transfers on QMS Testnet 2, for PQ Wallet smart accounts and regular wallets.',
+    details: [
+      'DCA swaps through Qwap DEX and scheduled ERC-20 transfers, enforced on-chain by RecurringVault',
+      'Sign once to lock interval, daily cap and slippage bounds; keepers execute due runs without holding funds',
+      'Works with PQ Wallet smart accounts and standard EVM wallets on QMS Testnet 2',
+      'Dashboard: qms-recurring-dashboard.vercel.app',
+      'Source: github.com/Arafat128/defi-autopilot/tree/feat/qms-recurring-vault',
+    ],
+  },
+  {
+    number: '04',
     name: 'Rite Research Desk',
     href: 'https://rite-woad.vercel.app/',
     display: 'rite-woad.vercel.app',
@@ -26,7 +71,7 @@ const builds: Build[] = [
     ],
   },
   {
-    number: '02',
+    number: '05',
     name: 'Waap Tools',
     href: 'https://waap-research.vercel.app/',
     display: 'waap-research.vercel.app',
@@ -41,7 +86,7 @@ const builds: Build[] = [
     ],
   },
   {
-    number: '03',
+    number: '06',
     name: 'DeFi Autopilot',
     href: 'https://github.com/Arafat128/defi-autopilot',
     display: 'github.com/Arafat128/defi-autopilot',
@@ -56,7 +101,7 @@ const builds: Build[] = [
     ],
   },
   {
-    number: '04',
+    number: '07',
     name: 'VoiceSense PD',
     href: 'https://github.com/Arafat128/VoiceSense-PD',
     display: 'github.com/Arafat128/VoiceSense-PD',
